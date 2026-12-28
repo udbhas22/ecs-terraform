@@ -1,0 +1,13 @@
+# Provider plugins and module cache, recreated by terraform init
+.terraform/
+
+# State files contain resource IDs and sometimes secrets: never commit them
+*.tfstate
+*.tfstate.*
+
+# Crash logs and saved plans
+crash.log
+*.tfplan
+
+# Keep the dependency lock file: it pins provider versions for everyone
+!.terraform.lock.hcl
